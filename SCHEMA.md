@@ -46,6 +46,7 @@ last_made: 2026-10-12
 
 `effort` means how much *attention* it costs, which is what actually decides whether
 a dish gets cooked on a weeknight:
+
 - `easy` — one pan/pot, or a hands-off oven/braise
 - `medium` — two components in parallel
 - `active` — a sear-plus-pan-sauce build, or anything needing a timer and a stir
