@@ -69,6 +69,8 @@ sausage — patties, crumbles, or casings. Scales by 2 lb increments.
   **20 g protein each**; two patties (~40 g) is a modest dinner, so add a third
   patty or a protein side to land in the 45–55 g range.
 - **Yield:** about 8 × 4 oz patties, or the equivalent loose sausage.
+- **Where this batch goes:** [[red-sauce-chicken-sausage]] uses the full 2 lb — brown it
+  in chunks rather than shaping patties, and don't add fennel seed to the sauce.
 - **To freeze:** freeze raw, shaped and separated, before it's cooked — thawing
   cooked sausage reheats dry. Portion into 4-oz patties with parchment between.
 - **Doubling:** scale the whole batch, not just the meat. The ratio is the recipe.
