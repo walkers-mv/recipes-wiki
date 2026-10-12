@@ -7,6 +7,7 @@ not a link. The table below is the whole collection at a glance.
 |---|---|---|---|---|---|
 | [Sheet-Pan Harissa Chicken Thighs, Chickpeas & Carrots](recipes/sheet-pan-harissa-chicken.md) | ~50 g | 40 min | easy | chicken · sheet-pan | 2026-10-12 |
 | [Slow-Cooked Beef & Vegetable Stew](recipes/slow-cooked-beef-stew.md) | ~50 g | 2.5 hr | easy (hands-off) | beef · one-pot · makes extra | — |
+| [Chicken Sausage (Seasoning Blend for 2 lb Ground Chicken)](recipes/chicken-sausage.md) | ~40 g | 35 min | easy | chicken · sausage · seasoning · batch | — |
 
 ## How this wiki works
 
