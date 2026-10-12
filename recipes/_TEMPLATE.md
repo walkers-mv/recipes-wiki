@@ -14,15 +14,19 @@ One sentence on what this dish is and when you'd cook it.
 ## Ingredients
 
 **Meat & Seafood**
+
 - ingredient — quantity
 
 **Produce**
+
 - ingredient — quantity
 
 **Dairy & Eggs**
+
 - ingredient — quantity
 
 **Pantry**
+
 - ingredient — quantity (if low)
 
 ## Method

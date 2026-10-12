@@ -15,9 +15,11 @@ sausage — patties, crumbles, or casings. Scales by 2 lb increments.
 ## Ingredients
 
 **Meat**
+
 - Ground chicken — 2 lb
 
 **The blend** (mix separately before it touches the meat)
+
 - Kosher salt — 2 tsp
 - Crushed fennel seed — 1½ tsp
 - Italian seasoning — 2 tsp
@@ -28,9 +30,11 @@ sausage — patties, crumbles, or casings. Scales by 2 lb increments.
 - Paprika — ½ tsp (optional)
 
 **Produce**
+
 - Roasted fennel — ½–⅔ cup, finely chopped (optional)
 
 **Pantry**
+
 - Olive oil — 2 tbsp, especially if the ground chicken is lean
 
 ## Method

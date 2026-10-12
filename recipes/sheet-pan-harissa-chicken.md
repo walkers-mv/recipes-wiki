@@ -16,22 +16,27 @@ The yogurt sauce is not optional — it's the cooling half of the harissa.
 ## Ingredients
 
 **Meat**
+
 - Boneless chicken thighs — 1.75–2 lb
 
 **Produce**
+
 - Carrots — 1 lb, cut into thick coins
 - Red onion — 1, cut into wedges
 - Garlic — 2 cloves, grated (sauce)
 - Lemon — 1 (sauce + finishing squeeze)
 
 **Canned & Jarred**
+
 - Chickpeas — 2 cans, drained and dried
 - Harissa paste — 2 heaped tbsp
 
 **Dairy**
+
 - Plain full-fat Greek yogurt — 8 oz
 
 **Pantry**
+
 - Olive oil, cumin, smoked paprika, kosher salt, black pepper
 - Rice or pita, to serve
 

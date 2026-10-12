@@ -54,8 +54,15 @@ a dish gets cooked on a weeknight:
 
 ```markdown
 ## Ingredients
-- quantities on every line, grouped the way you shop (Meat / Produce / Dairy /
-  Pantry) when the list is long; inline is fine when it's short
+
+**Meat**
+
+- quantities on every line, grouped the way you shop (Produce / Dairy / Pantry)
+  when the list is long; inline is fine when it's short
+- note the blank line after every group label — see Rule 6
+
+**Pantry**
+
 - mark pantry staples "if low" / "if out"
 
 ## Method
@@ -79,3 +86,10 @@ Optionally `## Variations` after Notes.
 4. **`## Notes` is append-only.** It's a log of what you learned, not a spec.
 5. **Adding a recipe = new page + a row in `index.md`.** Two edits, no config changes:
    `mkdocs.yml` has no explicit `nav`, so new pages appear on their own.
+6. **Always put a blank line between a group label and its list.** `**Meat**` immediately
+   followed by `- item` renders as *run-on prose*, not bullets: Python-Markdown will not start
+   a list that interrupts a paragraph. It fails **silently** — no build warning, no failed
+   link, no 404, so a link-checker can't see it. Every ingredient group in this vault was
+   broken this way until someone read the rendered HTML. Copy `_TEMPLATE.md` (blank lines
+   baked in), and if a page looks wrong, check the raw HTML for `- ` inside a `<p>` rather
+   than trusting the source markdown. This applies to *any* bold label introducing a list.

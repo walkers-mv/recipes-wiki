@@ -16,9 +16,11 @@ the backup meal that covers a night that goes sideways.
 ## Ingredients
 
 **Meat**
+
 - Beef chuck — 3 lb, cut into 1.5-inch cubes
 
 **Produce**
+
 - Yellow onion — 1 large, diced
 - Carrots — 1 lb, in thick coins
 - Celery — 4 ribs, sliced
@@ -27,6 +29,7 @@ the backup meal that covers a night that goes sideways.
 - Frozen peas — 1 cup (added at the end)
 
 **Pantry**
+
 - Tomato paste — 2 tbsp
 - Beef stock — 3 cups
 - Red wine — 1 cup (or more stock)
