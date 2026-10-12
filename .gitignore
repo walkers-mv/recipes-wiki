@@ -1,0 +1,12 @@
+# Derived/cache junk only. Recipes are text; everything here should be committed.
+.obsidian/workspace*
+.trash/
+
+# Syncthing / cloud conflict copies
+*.sync-conflict-*
+.sync-conflict-*
+
+# Editor + OS junk
+.DS_Store
+*~
+*.swp
