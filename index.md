@@ -9,6 +9,7 @@ not a link. The table below is the whole collection at a glance.
 | [Slow-Cooked Beef & Vegetable Stew](recipes/slow-cooked-beef-stew.md) | ~50 g | 2.5 hr | easy (hands-off) | beef · one-pot · makes extra | — |
 | [Chicken Sausage (Seasoning Blend for 2 lb Ground Chicken)](recipes/chicken-sausage.md) | ~40 g | 35 min | easy | chicken · sausage · seasoning · batch | — |
 | [Red Sauce with Roasted Fennel, Roasted Garlic & Chicken Sausage](recipes/red-sauce-chicken-sausage.md) | ~26 g | 90 min | medium | sauce · chicken · fennel · batch · freezer-friendly | — |
+| [Chicken Parmesan with Creamy Vodka Sauce](recipes/chicken-parmesan-vodka-sauce.md) | ~52 g | 60 min | active | chicken · sauce · pasta · fried · italian | — |
 
 ## How this wiki works
 
