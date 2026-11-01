@@ -11,6 +11,7 @@ not a link. The table below is the whole collection at a glance.
 | [Red Sauce with Roasted Fennel, Roasted Garlic & Chicken Sausage](recipes/red-sauce-chicken-sausage.md) | ~26 g | 90 min | medium | sauce · chicken · fennel · batch · freezer-friendly | — |
 | [Chicken Parmesan with Creamy Vodka Sauce](recipes/chicken-parmesan-vodka-sauce.md) | ~52 g | 60 min | active | chicken · sauce · pasta · fried · italian | — |
 | [Smoky Ancho–Chipotle Beef Chili](recipes/smoky-ancho-chipotle-beef-chili.md) | ~34 g | 2 hr | medium | beef · chili · one-pot · batch | — |
+| [Brisket Rub — Whiskey Bent Pecanerry, Traeger Coffee Rub & Salt](recipes/brisket-rub.md) | ~57 g | 5 min | easy | beef · seasoning · batch · rub | — |
 
 ## How this wiki works
 
