@@ -29,26 +29,26 @@ be written in.
 **Produce**
 
 - Dried ancho chiles — 60 g · 6.6% · 3 chiles, roughly 20 g each
-- Yellow onion — 280 g · 31% · 1 large, diced
+- Yellow onion — 280 g · 30.9% · 1 large, diced
 - Garlic — 15 g · 1.7% · 5 cloves, minced
 
 **Canned & jarred**
 
 - Chipotle peppers in adobo — 20 g · 2.2% · 2 peppers, plus 16 g adobo sauce · 1.8% · 1 tbsp — **not two cans**
-- Crushed tomatoes — 411 g · 45% · one 14–15 oz can
-- Pinto beans — 520 g · 57% · two 15 oz cans, drained and rinsed
+- Crushed tomatoes — 411 g · 45.3% · one 14–15 oz can
+- Pinto beans — 520 g · 57.3% · two 15 oz cans, drained and rinsed
 
 **Pantry**
 
-- Low-sodium beef stock — 473 g · 52% · 2 cups, divided (355 g hot, for soaking the anchos; 118 g for the pot)
+- Low-sodium beef stock — 473 g · 52.2% · 2 cups, divided (355 g hot, for soaking the anchos; 118 g for the pot)
 - Tomato paste — 32 g · 3.5% · 2 tbsp
-- Ground cumin — 6.3 g · 0.7% · 1 tbsp
-- Dried oregano — 2 g · 0.2% · 2 tsp
-- Smoked paprika — 2.3 g · 0.3% · 1 tsp
+- Ground cumin — 6.3 g · 0.69% · 1 tbsp
+- Dried oregano — 2 g · 0.22% · 2 tsp
+- Smoked paprika — 2.3 g · 0.25% · 1 tsp
 - Worcestershire sauce — 17 g · 1.9% · 1 tbsp
-- Masa harina — 8–16 g · 0.9–1.8% · 1–2 tbsp, optional, for thickening
-- Apple cider vinegar — 5–10 g · 0.6–1.1% · 1–2 tsp
-- Fine salt, black pepper, and a little neutral oil — 6 g salt · 0.7% · 1 tsp fine salt; the rest as needed
+- Masa harina — 8–16 g · 0.88–1.76% · 1–2 tbsp, optional, for thickening
+- Apple cider vinegar — 5–10 g · 0.55–1.10% · 1–2 tsp
+- Fine salt, black pepper, and a little neutral oil — 6 g salt · 0.66% · 1 tsp fine salt; the rest as needed
 
 **To serve**
 
@@ -138,7 +138,7 @@ be written in.
   (they run 15–25 g — weigh the bag if it says), a large onion at 280 g, a clove
   at 3 g, and 260 g drained per 15 oz can of pintos. Nothing here was rounded to
   look tidy, so a 5.5 lb batch may come out one gram off the table and that's fine.
-- **Salt is a floor, not a target.** 6 g is 0.7% of the meat but only ~0.2% of the
+- **Salt is a floor, not a target.** 6 g is 0.66% of the meat but only ~0.2% of the
   ~2.8 kg finished pot. Low-sodium stock and rinsed beans put very little salt in
   from elsewhere, so a pot this size usually lands nearer **11–14 g total
   (0.4–0.5% of the pot)**. Start with the 6 g, taste at the end, and add in 3 g
