@@ -30,7 +30,8 @@ toss them wet with Frank's and lemon pepper.
 
 - Party wings — any weight; weigh them first and dose the rub off that weight (Costco organic party wings)
 
-**To serve — Atlanta lemon pepper wet** (optional; my working amounts, see Notes)
+**To serve — Atlanta lemon pepper wet** (optional; my working amounts, see Notes —
+[the lemon pepper wet scene, Atlanta S1E2](https://youtu.be/rHZvNRcHxUE))
 
 - Frank's RedHot wing sauce — to taste, ~½ cup for 1 kg of wings
 - Unsalted butter — 4 tbsp per 1 kg of wings
@@ -102,3 +103,7 @@ The percentages never change; the grams below are the arithmetic done for you.
 - **Shares no ingredients with anything else in the vault yet** — the brisket rub and
   Midnight Asada are also percentage-of-meat blends, but they share no seasonings with
   this rub, so nothing to cross-link.
+- **The lemon pepper wet link** (added 2027-01-01, his request) —
+  https://youtu.be/rHZvNRcHxUE — the clip is "Atlanta S1E2 | The Lemon Pepper Wet Scene |
+  The Hollywood Showdown". It rides on the "To serve — Atlanta lemon pepper wet" group as a
+  nod to the name, not as a method source; the sauce amounts in this page are still mine.
