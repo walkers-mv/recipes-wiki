@@ -1,11 +1,11 @@
 ---
-title: Shane's Thanksgiving Sausage & Bacon Stuffing
+title: Sage Stuffing
 serves: 11
 protein_g: 16
 time_min: 80
 effort: medium
 tags: [pork, stuffing, side, thanksgiving, make-ahead]
-source: original — Shane's Thanksgiving stuffing, proportions estimated for a generous family-sized batch
+source: original — proportions estimated for a generous family-sized batch
 last_made: —
 ---
 
@@ -78,3 +78,4 @@ seasoned bread crumbs. Baked in a 9 × 13-inch baking dish. Serves 10–12.
   stock in the pan it's the check worth keeping.
 - **No shared ingredients with anything else in the vault yet —** nothing to
   cross-link.
+- **Renamed 2027-01-01** to **Sage Stuffing** (from "Shane's Thanksgiving Sausage & Bacon Stuffing"), slug now `sage-stuffing` — at his request, not called "Shane's".
