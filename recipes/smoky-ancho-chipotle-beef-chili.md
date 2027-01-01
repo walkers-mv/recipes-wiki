@@ -110,9 +110,8 @@ One pot, about two hours, and it holds up as leftovers.
 - **Ancho vs. chipotle are doing different jobs:** ancho gives the dark, fruity
   depth, chipotle supplies the smoke and the heat. Don't trade one for more of
   the other without expecting a different chili.
-- **Shares ingredients with** [[slow-cooked-beef-stew]] — beef, yellow onion,
-  garlic, beef stock, tomato paste — and with [[red-sauce-chicken-sausage]] —
-  crushed tomatoes, tomato paste, garlic.
+- **Shares ingredients with** [[red-sauce-chicken-sausage]] — crushed tomatoes,
+  tomato paste, garlic.
 
 ## Variations
 
