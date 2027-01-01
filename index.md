@@ -12,6 +12,7 @@ not a link. The table below is the whole collection at a glance.
 | [Chicken Parmesan with Creamy Vodka Sauce](recipes/chicken-parmesan-vodka-sauce.md) | ~52 g | 60 min | active | chicken · sauce · pasta · fried · italian | — |
 | [Smoky Ancho–Chipotle Beef Chili](recipes/smoky-ancho-chipotle-beef-chili.md) | ~34 g | 2 hr | medium | beef · chili · one-pot · batch | — |
 | [Brisket Rub — Whiskey Bent Pecanerry, Traeger Coffee Rub & Salt (by meat weight)](recipes/brisket-rub.md) | ~43 g | 5 min | easy | beef · seasoning · batch · rub | — |
+| [Midnight Asada — Ancho-Coffee & Carne Asada Rub (by meat weight)](recipes/midnight-asada.md) | ~52 g | 45 min | medium | beef · rub · seasoning · grill | — |
 
 ## How this wiki works
 
