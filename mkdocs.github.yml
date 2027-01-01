@@ -1,0 +1,77 @@
+# Public GitHub Pages build for walkers-mv/recipes-wiki.
+#
+# NOT used by the home-lab site (that is ~/recipes-wiki-site/mkdocs.yml, which
+# carries the shared cross-wiki nav and the LAN site_url).
+#
+# Used by .github/workflows/pages.yml, which checks this repo out at ./vault and
+# runs `mkdocs build -f mkdocs.github.yml` from the workflow workspace. So the
+# paths below (docs_dir/site_dir) are relative to THAT workspace, not to the
+# repo root — MkDocs refuses a config file that sits inside its own docs_dir,
+# which is why the config cannot simply live next to the markdown and point at ".".
+site_name: Recipes
+site_url: https://walkers-mv.github.io/recipes-wiki/
+site_description: What I actually cook — quantities, technique, and what to change next time
+docs_dir: vault
+site_dir: site
+use_directory_urls: true
+
+# No explicit `nav` on purpose: adding a recipe is a new page plus a row in
+# index.md, with no config edit. MkDocs auto-builds the nav from the file tree.
+not_in_nav: |
+  /SCHEMA.md
+  /recipes/_TEMPLATE.md
+  /README.md
+
+exclude_docs: |
+  mkdocs.github.yml
+  .gitignore
+  .git/
+
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.details
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.smartsymbols
+  - pymdownx.magiclink
+
+plugins:
+  - search
+  - roamlinks
