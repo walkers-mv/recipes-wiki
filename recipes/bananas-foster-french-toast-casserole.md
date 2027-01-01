@@ -57,11 +57,11 @@ fridge until morning. Baked in a 9 × 13-inch pan. Serves 8–10.
 4. **Next morning — preheat and top.** Preheat the oven to 350°F (conventional bake).
    Sprinkle with pecans, melted butter and brown sugar.
 5. **Bake.**
-   - Stainless steel or other light-colored metal: cover with foil and bake for
-     25–30 minutes; uncover and bake for 20–25 minutes (45–55 minutes total).
-   - Glass or ceramic: cover with foil and bake for 30 minutes; uncover and bake for
-     another 25–30 minutes (55–60 minutes total).
-   - For any pan, continue baking until golden brown and the center reaches 160°F.
+    - Stainless steel or other light-colored metal: cover with foil and bake for
+      25–30 minutes; uncover and bake for 20–25 minutes (45–55 minutes total).
+    - Glass or ceramic: cover with foil and bake for 30 minutes; uncover and bake for
+      another 25–30 minutes (55–60 minutes total).
+    - For any pan, continue baking until golden brown and the center reaches 160°F.
 6. **Rest and serve.** Rest for 10–15 minutes. Spoon the banana caramel from the
    bottom over each serving.
 
