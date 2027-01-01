@@ -11,9 +11,12 @@ The contract for this vault. Keep it short enough that it actually gets followed
 | `recipes/_TEMPLATE.md` | copy-to-start template (hidden from the site nav) |
 | `SCHEMA.md` | this file (hidden from the site nav) |
 
-This is a **git repo** (`walkers-mv/recipes-wiki`, private). Edits are committed and
+This is a **public git repo** (`walkers-mv/recipes-wiki`). Edits are committed and
 pushed automatically every 15 minutes by `wiki-git-sync@recipes.timer`. It is served
-read-only at `/recipes/` on the wiki router (`:8088`, LAN + tailnet, no auth).
+read-only at `/recipes/` on the wiki router (`:8088`, LAN + tailnet, no auth) and on
+GitHub Pages at https://walkers-mv.github.io/recipes-wiki/ (built by
+`.github/workflows/pages.yml` using `mkdocs.github.yml` — a separate config with no
+links to the private home-lab wikis).
 
 ## Frontmatter contract
 

@@ -31,8 +31,12 @@ jobs:
       - name: Install MkDocs + Material + roamlinks
         run: pip install mkdocs-material mkdocs-roamlinks-plugin
 
+      # MkDocs refuses a config file that lives inside its own docs_dir, so the
+      # config is staged at the workspace root and points docs_dir at ./vault.
       - name: Build site
-        run: mkdocs build -f vault/mkdocs.github.yml
+        run: |
+          cp vault/mkdocs.github.yml mkdocs.yml
+          mkdocs build -f mkdocs.yml
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
