@@ -13,6 +13,7 @@ not a link. The table below is the whole collection at a glance.
 | [Midnight Asada — Ancho-Coffee & Carne Asada Rub (by meat weight)](recipes/midnight-asada.md) | ~52 g | 45 min | medium | beef · rub · seasoning · grill | — |
 | [Bananas Foster French Toast Casserole](recipes/bananas-foster-french-toast-casserole.md) | ~13 g | 75 min | medium | breakfast · casserole · overnight · make-ahead | — |
 | [Sage Stuffing](recipes/sage-stuffing.md) | ~16 g | 80 min | medium | pork · stuffing · side · thanksgiving · make-ahead | — |
+| [Crispy Chicken Wings — Baking-Powder Dry Rub, Oven or Traeger](recipes/crispy-chicken-wings.md) | ~30 g | 80 min | easy | chicken · wings · seasoning · grill · batch | — |
 
 ## How this wiki works
 
